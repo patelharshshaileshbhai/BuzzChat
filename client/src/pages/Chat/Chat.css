@@ -1,0 +1,203 @@
+.chat-layout {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Sidebar */
+.chat-sidebar {
+    width: 360px;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    background: var(--surface-1);
+    border-right: 1px solid var(--border-primary);
+}
+
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--spacing-4);
+    border-bottom: 1px solid var(--border-primary);
+}
+
+.app-title {
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+[data-theme="neon-blue"] .app-title,
+[data-theme="neon-best"] .app-title {
+    background: var(--gradient-accent);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.sidebar-actions {
+    display: flex;
+    gap: var(--spacing-2);
+}
+
+.icon-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-full);
+    color: var(--text-secondary);
+    transition: all var(--transition-fast);
+}
+
+.icon-btn:hover {
+    background: var(--bg-hover);
+    color: var(--text-primary);
+}
+
+.sidebar-search {
+    padding: var(--spacing-3) var(--spacing-4);
+    border-bottom: 1px solid var(--border-primary);
+}
+
+.conversations-list {
+    flex: 1;
+    overflow-y: auto;
+    padding: var(--spacing-2);
+}
+
+.empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    color: var(--text-muted);
+    gap: var(--spacing-2);
+}
+
+.sidebar-footer {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-3);
+    padding: var(--spacing-4);
+    border-top: 1px solid var(--border-primary);
+    background: var(--surface-2);
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.user-name {
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.user-status {
+    font-size: var(--font-size-xs);
+    color: var(--success);
+}
+
+/* Main Chat Area */
+.chat-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: var(--bg-primary);
+}
+
+.chat-header {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-3);
+    padding: var(--spacing-4);
+    background: var(--surface-1);
+    border-bottom: 1px solid var(--border-primary);
+}
+
+.chat-header-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-header-name {
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.chat-header-status {
+    font-size: var(--font-size-sm);
+    color: var(--text-tertiary);
+}
+
+.chat-messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: var(--spacing-4);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-3);
+}
+
+.chat-empty {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.chat-empty-content {
+    text-align: center;
+    color: var(--text-muted);
+}
+
+.chat-empty-content svg {
+    margin-bottom: var(--spacing-4);
+    opacity: 0.5;
+}
+
+.chat-empty-content h2 {
+    font-size: var(--font-size-xl);
+    color: var(--text-primary);
+    margin-bottom: var(--spacing-2);
+}
+
+/* Neon theme effects */
+[data-theme="neon-blue"] .chat-sidebar {
+    background: rgba(15, 21, 56, 0.95);
+    backdrop-filter: blur(10px);
+}
+
+[data-theme="neon-blue"] .app-title {
+    text-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+}
+
+[data-theme="neon-blue"] .sidebar-footer {
+    background: rgba(21, 28, 74, 0.8);
+    border-color: rgba(0, 212, 255, 0.2);
+}
+
+[data-theme="neon-blue"] .chat-header {
+    background: rgba(15, 21, 56, 0.95);
+    backdrop-filter: blur(10px);
+    border-color: rgba(0, 212, 255, 0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .chat-sidebar {
+        position: absolute;
+        transform: translateX(-100%);
+        z-index: 100;
+        height: 100%;
+    }
+
+    .chat-sidebar.open {
+        transform: translateX(0);
+    }
+}

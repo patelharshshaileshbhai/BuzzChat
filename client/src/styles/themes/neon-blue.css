@@ -1,0 +1,131 @@
+/* =====================================================
+   NEON BLUE THEME
+   Cyberpunk/futuristic with glowing effects
+   ===================================================== */
+
+[data-theme="neon-blue"] {
+    /* Background Colors */
+    --bg-primary: #0a0e27;
+    --bg-secondary: #0f1538;
+    --bg-tertiary: #151c4a;
+    --bg-hover: #1a2357;
+    --bg-active: #212b6b;
+
+    /* Surface Colors */
+    --surface-1: #0f1538;
+    --surface-2: #151c4a;
+    --surface-3: #1a2357;
+
+    /* Text Colors */
+    --text-primary: #e0e7ff;
+    --text-secondary: #a5b4fc;
+    --text-tertiary: #818cf8;
+    --text-muted: #6366f1;
+    --text-inverse: #0a0e27;
+
+    /* Border Colors */
+    --border-primary: #312e81;
+    --border-secondary: #4338ca;
+    --border-focus: #00d4ff;
+
+    /* Accent Colors - Neon Cyan */
+    --accent-primary: #00d4ff;
+    --accent-secondary: #00b4e6;
+    --accent-tertiary: #0099cc;
+    --accent-light: rgba(0, 212, 255, 0.15);
+
+    /* Secondary Accent - Electric Purple */
+    --accent-2-primary: #a855f7;
+    --accent-2-secondary: #9333ea;
+    --accent-2-light: rgba(168, 85, 247, 0.15);
+
+    /* Status Colors */
+    --success: #22d3ee;
+    --success-light: rgba(34, 211, 238, 0.15);
+    --warning: #fbbf24;
+    --warning-light: rgba(251, 191, 36, 0.15);
+    --error: #f43f5e;
+    --error-light: rgba(244, 63, 94, 0.15);
+    --info: #00d4ff;
+    --info-light: rgba(0, 212, 255, 0.15);
+
+    /* Online Status */
+    --online: #22d3ee;
+    --offline: #6366f1;
+    --away: #fbbf24;
+
+    /* Message Bubbles */
+    --message-sent: linear-gradient(135deg, #00d4ff 0%, #a855f7 100%);
+    --message-sent-text: #ffffff;
+    --message-received: #151c4a;
+    --message-received-text: #e0e7ff;
+
+    /* Input */
+    --input-bg: #0a0e27;
+    --input-border: #312e81;
+    --input-focus-border: #00d4ff;
+    --input-placeholder: #6366f1;
+
+    /* Scrollbar */
+    --scrollbar-track: #151c4a;
+    --scrollbar-thumb: #4338ca;
+    --scrollbar-thumb-hover: #6366f1;
+
+    /* Shadows & Glows */
+    --shadow-color: rgba(0, 0, 0, 0.4);
+    --shadow-glow: 0 0 20px rgba(0, 212, 255, 0.3);
+    --shadow-glow-intense: 0 0 30px rgba(0, 212, 255, 0.5), 0 0 60px rgba(168, 85, 247, 0.3);
+
+    /* Neon Effects */
+    --neon-cyan: #00d4ff;
+    --neon-purple: #a855f7;
+    --neon-pink: #f43f5e;
+    --neon-green: #22d3ee;
+
+    /* Gradient Backgrounds */
+    --gradient-primary: linear-gradient(135deg, #0a0e27 0%, #1a1f4e 50%, #0f1538 100%);
+    --gradient-accent: linear-gradient(135deg, #00d4ff 0%, #a855f7 100%);
+    --gradient-surface: linear-gradient(180deg, #151c4a 0%, #0f1538 100%);
+}
+
+/* Neon Theme Special Effects */
+[data-theme="neon-blue"] .neon-glow {
+    box-shadow: var(--shadow-glow);
+}
+
+[data-theme="neon-blue"] .neon-glow-intense {
+    box-shadow: var(--shadow-glow-intense);
+}
+
+[data-theme="neon-blue"] .neon-border {
+    border: 1px solid var(--accent-primary);
+    box-shadow: 0 0 10px rgba(0, 212, 255, 0.3), inset 0 0 10px rgba(0, 212, 255, 0.1);
+}
+
+[data-theme="neon-blue"] .neon-text {
+    color: var(--accent-primary);
+    text-shadow: 0 0 10px rgba(0, 212, 255, 0.5), 0 0 20px rgba(0, 212, 255, 0.3);
+}
+
+[data-theme="neon-blue"] .gradient-text {
+    background: var(--gradient-accent);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Animated background particles effect */
+[data-theme="neon-blue"]::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    background:
+        radial-gradient(circle at 20% 80%, rgba(0, 212, 255, 0.05) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(168, 85, 247, 0.05) 0%, transparent 50%),
+        radial-gradient(circle at 50% 50%, rgba(99, 102, 241, 0.03) 0%, transparent 70%);
+    z-index: -1;
+}

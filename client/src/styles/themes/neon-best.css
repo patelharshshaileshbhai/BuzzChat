@@ -1,0 +1,119 @@
+/* =====================================================
+   NEON BEST THEME
+   Deep blacks, intense neon accents, high contrast
+   ===================================================== */
+
+[data-theme="neon-best"] {
+    /* Background Colors */
+    --bg-primary: #000000;
+    --bg-secondary: #050505;
+    --bg-tertiary: #0a0a0a;
+    --bg-hover: #111111;
+    --bg-active: #161616;
+
+    /* Surface Colors */
+    --surface-1: #050505;
+    --surface-2: #0a0a0a;
+    --surface-3: #111111;
+
+    /* Text Colors */
+    --text-primary: #ffffff;
+    --text-secondary: #a3a3a3;
+    --text-tertiary: #737373;
+    --text-muted: #525252;
+    --text-inverse: #000000;
+
+    /* Border Colors */
+    --border-primary: #1f1f1f;
+    --border-secondary: #262626;
+    --border-focus: #00f3ff;
+
+    /* Accent Colors - Cyber Cyan */
+    --accent-primary: #00f3ff;
+    --accent-secondary: #00c7d1;
+    --accent-tertiary: #009ba3;
+    --accent-light: rgba(0, 243, 255, 0.15);
+
+    /* Secondary Accent - Hot Pink */
+    --accent-2-primary: #ff00ff;
+    --accent-2-secondary: #d100d1;
+    --accent-2-light: rgba(255, 0, 255, 0.15);
+
+    /* Status Colors */
+    --success: #00ff9d;
+    --success-light: rgba(0, 255, 157, 0.15);
+    --warning: #ffb700;
+    --warning-light: rgba(255, 183, 0, 0.15);
+    --error: #ff0055;
+    --error-light: rgba(255, 0, 85, 0.15);
+    --info: #00f3ff;
+    --info-light: rgba(0, 243, 255, 0.15);
+
+    /* Online Status */
+    --online: #00ff9d;
+    --offline: #525252;
+    --away: #ffb700;
+
+    /* Message Bubbles */
+    --message-sent: linear-gradient(135deg, #00f3ff 0%, #bc13fe 100%);
+    --message-sent-text: #000000;
+    --message-received: #111111;
+    --message-received-text: #ffffff;
+
+    /* Input */
+    --input-bg: #050505;
+    --input-border: #1f1f1f;
+    --input-focus-border: #00f3ff;
+    --input-placeholder: #525252;
+
+    /* Scrollbar */
+    --scrollbar-track: #050505;
+    --scrollbar-thumb: #262626;
+    --scrollbar-thumb-hover: #00f3ff;
+
+    /* Shadows & Glows */
+    --shadow-color: rgba(0, 0, 0, 0.8);
+    --shadow-glow: 0 0 15px rgba(0, 243, 255, 0.5);
+    --shadow-glow-intense: 0 0 25px rgba(0, 243, 255, 0.7), 0 0 50px rgba(188, 19, 254, 0.5);
+
+    /* Gradient Backgrounds */
+    --gradient-primary: linear-gradient(180deg, #000000 0%, #0a0a0a 100%);
+    --gradient-accent: linear-gradient(135deg, #00f3ff 0%, #bc13fe 100%);
+    --gradient-surface: linear-gradient(180deg, #050505 0%, #0a0a0a 100%);
+}
+
+/* Neon Best Special Effects */
+[data-theme="neon-best"] .neon-glow {
+    box-shadow: 0 0 10px rgba(0, 243, 255, 0.3), 0 0 20px rgba(0, 243, 255, 0.2);
+}
+
+[data-theme="neon-best"] .neon-text {
+    color: #fff;
+    text-shadow: 0 0 5px #00f3ff, 0 0 10px #00f3ff;
+}
+
+[data-theme="neon-best"] .neon-border {
+    border: 1px solid #00f3ff;
+    box-shadow: 0 0 5px #00f3ff, inset 0 0 5px #00f3ff;
+}
+
+[data-theme="neon-best"] input:focus,
+[data-theme="neon-best"] textarea:focus {
+    box-shadow: 0 0 10px rgba(0, 243, 255, 0.3);
+    border-color: #00f3ff;
+}
+
+/* Ambient Glow Background */
+[data-theme="neon-best"]::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    background:
+        radial-gradient(circle at 15% 50%, rgba(0, 243, 255, 0.03) 0%, transparent 40%),
+        radial-gradient(circle at 85% 30%, rgba(188, 19, 254, 0.03) 0%, transparent 40%);
+    z-index: -1;
+}
